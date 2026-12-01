@@ -1,19 +1,19 @@
 #page title
-page_title                                :                                           # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+page_title                                : "YomuNews: easy Japanese news at your JLPT level"
 
 # App Info
 ios_app_id                                : 6752134112                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
 ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 
-appstore_link                             :                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
+appstore_link                             : https://apps.apple.com/app/id6752134112?pt=126820905&ct=web-landing&mt=8
 playstore_link                            :                                           # Enter Google Play Store URL.
-presskit_download_link                    : https://emilbaehr.com                                          # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file). 
+presskit_download_link                    : 
                                                                                       # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
 
 app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Write a short tagline for your app.
+app_description                           : "Short Japanese news at your JLPT level, N5 to N1, with furigana, audio and a quiz that grades you after each article. Free to read, no ads, no daily limit."
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
@@ -21,9 +21,9 @@ enable_smart_app_banner                   : true                                
 
 # Information About Yourself
 your_name                                 : Jackson Darrow
-your_link                                 : https://emilbaehr.com                     
+your_link                                 : https://jacksondarrow.dev
 your_city                                 : New York City
-email_address                             : yomunews@googlegroup.com
+email_address                             : yomunews@googlegroups.com
 linkedin_username                         :                                           
 linkedin_company                          :                                           
 facebook_username                         :                                           
@@ -38,45 +38,33 @@ mastodon_link                             :
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
-  - title                                 : GitHub Pages Jekyll Theme
-    description                           : Designed for GitHub Pages. Fork. Edit _config.yml. Upload screenshot/video. Push to gh-pages branch. Voilá!
-    fontawesome_icon_name                 : magic
-    
-  - title                                 : iPhone Device Preview
-    description                           : Preview your app in the context of an iPhone device. Five different device colors included.
-    fontawesome_icon_name                 : mobile
+  - title                                 : News at your level
+    description                           : "One new article goes up every day, written at one JLPT level from N5 to N1, and there are more than 400 older ones to read in between. An article takes a couple of minutes."
+    fontawesome_icon_name                 : newspaper
 
-  - title                                 : Video Support
-    description                           : Preview app video on the iPhone device simply by placing your video files in the videos folder.
-    fontawesome_icon_name                 : play-circle
+  - title                                 : Furigana and a tap-a-word dictionary
+    description                           : "Readings over the kanji. Tap a word for its reading and meaning, and save it to your vocabulary list."
+    fontawesome_icon_name                 : language
 
-  - title                                 : Automatic Icon and Metadata
-    description                           : Enter iOS app ID in the _config.yml file to automatically fetch app icon, price and App Store Link.
-    fontawesome_icon_name                 : sync
+  - title                                 : Listen along
+    description                           : "Play the audio and the highlight follows it word by word. An English translation for each paragraph stays hidden until you ask for it."
+    fontawesome_icon_name                 : headphones
 
-  - title                                 : Easy to Tweak
-    description                           : Tweak accent color, images, icons and transparency via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : adjust
-  
-  - title                                 : Feature List
-    description                           : Add features (like this one) to your site via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : star
+  - title                                 : A quiz after every article
+    description                           : "A few questions on what you just read: comprehension, vocabulary, grammar, kanji readings. Then a grade."
+    fontawesome_icon_name                 : check-circle
 
-  - title                                 : Smart App Banner
-    description                           : Display a smart app banner on iOS devices.
-    fontawesome_icon_name                 : arrow-alt-circle-down
+  - title                                 : Free to read
+    description                           : "Reading is free. No ads, no daily limit, and no account needed to start."
+    fontawesome_icon_name                 : book-open
 
-  - title                                 : Social Links
-    description                           : Easily add social media accounts and contact info in the footer via the _config.yml file. No HTML/CSS needed.
-    fontawesome_icon_name                 : link
-
-  - title                                 : FontAwesome Support
-    description                           : Pick custom Font Awesome icons for the feature list via the _config.yml file. No HTML/CSS needed.
+  - title                                 : How the articles are made
+    description                           : "They are written by AI from real news reports in English. The audio is a computer voice. New articles go through automatic checks before they are published. Some mistakes will still get through, and if you find one I'd like to hear about it."
     fontawesome_icon_name                 : info-circle
 
-  - title                                 : # New Feature Title
-    description                           : # New Feature Description
-    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
+  - title                                 : Points, streaks and a leaderboard
+    description                           : "There are points, a streak and medals, and a leaderboard if you sign in. All of it is optional. This is reading practice, not a course: it assumes you can already read hiragana and katakana."
+    fontawesome_icon_name                 : trophy
 
 
 
