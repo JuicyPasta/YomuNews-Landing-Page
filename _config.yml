@@ -1,133 +1,32 @@
-#page title
+# YomuNews landing page. The page itself is _layouts/default.html and assets/landing.css;
+# the standard it follows is ~/code/Projects/team/playbooks/landing-pages.md.
+
 page_title                                : "YomuNews: easy Japanese news at your JLPT level"
-
-# App Info
-ios_app_id                                : 6752134112                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
-ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
-
-appstore_link                             : https://apps.apple.com/app/id6752134112?pt=126820905&ct=web-landing&mt=8
-playstore_link                            :                                           # Enter Google Play Store URL.
-presskit_download_link                    : 
-                                                                                      # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
-
-app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_description                           : "Short Japanese news at your JLPT level, N5 to N1, with furigana, audio and a quiz that grades you after each article. Free to read, no ads, no daily limit."
 
-enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
+# Where the site is served (canonical and og: URLs). No trailing slash.
+site_url                                  : https://juicypasta.github.io/YomuNews-Landing-Page
 
-
-
-# Information About Yourself
-your_name                                 : Jackson Darrow
-your_link                                 : https://jacksondarrow.dev
-your_city                                 : New York City
-email_address                             : yomunews@googlegroups.com
-linkedin_username                         :                                           
-linkedin_company                          :                                           
-facebook_username                         :                                           
-instagram_username                        : 
-twitter_username                          : 
-github_username                           : 
-youtube_username                          :
-mastodon_link                             : 
-
-
-
-# Feature List                            Edit, add or remove features to be presented.
-features                                  :
-
-  - title                                 : News at your level
-    description                           : "One new article goes up every day, written at one JLPT level from N5 to N1, and there are more than 400 older ones to read in between. An article takes a couple of minutes."
-    fontawesome_icon_name                 : newspaper
-
-  - title                                 : Furigana and a tap-a-word dictionary
-    description                           : "Readings over the kanji. Tap a word for its reading and meaning, and save it to your vocabulary list."
-    fontawesome_icon_name                 : language
-
-  - title                                 : Listen along
-    description                           : "Play the audio and the highlight follows it word by word. An English translation for each paragraph stays hidden until you ask for it."
-    fontawesome_icon_name                 : headphones
-
-  - title                                 : A quiz after every article
-    description                           : "A few questions on what you just read: comprehension, vocabulary, grammar, kanji readings. Then a grade."
-    fontawesome_icon_name                 : check-circle
-
-  - title                                 : Free to read
-    description                           : "Reading is free. No ads, no daily limit, and no account needed to start."
-    fontawesome_icon_name                 : book-open
-
-  - title                                 : How the articles are made
-    description                           : "They are written by AI from real news reports in English. The audio is a computer voice. New articles go through automatic checks before they are published. Some mistakes will still get through, and if you find one I'd like to hear about it."
-    fontawesome_icon_name                 : info-circle
-
-  - title                                 : Points, streaks and a leaderboard
-    description                           : "There are points, a streak and medals, and a leaderboard if you sign in. All of it is optional. This is reading practice, not a course: it assumes you can already read hiragana and katakana."
-    fontawesome_icon_name                 : trophy
-
-
-
-# Theme Settings
-topbar_color                              : "#000000"
-topbar_transparency                       : 0.1
-topbar_title_color                        : "#ffffff"
-
-cover_image                               : assets/headerimage.png                    # Replace with alternative image path or image URL.
-cover_overlay_color                       : "#363b3d"
-cover_overlay_transparency                : 0.8
-
-device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
-
-body_background_color                     : "#ffffff"
-
-link_color                                : "#1d63ea"
-
-app_title_color                           : "#ffffff"
-app_price_color                           : "#ffffff"
-app_description_color                     : "#ffffff"
-
-feature_title_color                       : "#000000"
-feature_text_color                        : "#666666"
-
-feature_icons_foreground_color            : "#1d63ea"
-feature_icons_background_color            : "#e6e6e6"
-
-social_icons_foreground_color             : "#666666"
-social_icons_background_color             : "#e6e6e6"
-
-footer_text_color                         : "#666666"
-
-
-
-
-
-
-
-
-
-
-
+# App Store
+ios_app_id                                : 6752134112
+appstore_link                             : https://apps.apple.com/app/id6752134112?pt=126820905&ct=web-yomunews&mt=8
+enable_smart_app_banner                   : true                                      # The "Open in App Store" banner in iOS Safari.
 
 
 ####################################################
-### Jekyll Configuration. No need to touch this. ###
+### Jekyll configuration                         ###
 ####################################################
 
-# Set the Sass partials directory, as we're using @imports
-sass:
-  style: :compressed # You might prefer to minify using :compressed
-
-# Exclude these files from your production _site
 exclude:
   - LICENSE
   - README.md
   - CNAME
+  - Gemfile
+  - Gemfile.lock
 
 collections:
   pages:
     output: true
     permalink: /:path/
 
-# Markdown rendering
 markdown: kramdown
