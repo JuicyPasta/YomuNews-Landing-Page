@@ -1,6 +1,6 @@
 # YomuNews site
 
-Live at https://juicypasta.github.io/YomuNews-Landing-Page/. Jekyll on GitHub Pages, built from `master`.
+Live at https://yomunews.ottoapp.dev/ (`CNAME`). The old address, https://juicypasta.github.io/YomuNews-Landing-Page/, redirects there, so links to it (the App Store listing's privacy policy among them) keep working. Jekyll on GitHub Pages, built from `master`.
 
 One page about the app, plus the privacy policy and terms the app and its App Store listing link to. Those two URLs (`/privacypolicy/`, `/tos/`) can't move.
 

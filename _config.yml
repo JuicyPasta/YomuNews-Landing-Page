@@ -5,7 +5,9 @@ page_title                                : "YomuNews: easy Japanese news at you
 app_description                           : "Short Japanese news at your JLPT level, N5 to N1, with furigana, audio and a quiz that grades you after each article. Free to read, no ads, no daily limit."
 
 # Where the site is served (canonical and og: URLs). No trailing slash.
-site_url                                  : https://juicypasta.github.io/YomuNews-Landing-Page
+# The old address, juicypasta.github.io/YomuNews-Landing-Page/, redirects here.
+url                                       : https://yomunews.ottoapp.dev
+baseurl                                   : ""
 
 # App Store
 ios_app_id                                : 6752134112
@@ -20,7 +22,6 @@ enable_smart_app_banner                   : true                                
 exclude:
   - LICENSE
   - README.md
-  - CNAME
   - Gemfile
   - Gemfile.lock
 

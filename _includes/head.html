@@ -5,7 +5,7 @@
 
 	<title>{% if page.title %}{{ page.title }} · YomuNews{% else %}{{ site.page_title }}{% endif %}</title>
 	<meta name="description" content="{{ site.app_description | escape }}">
-	<link rel="canonical" href="{{ site.site_url }}{{ page.url }}">
+	<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 
 	{% if site.enable_smart_app_banner %}<meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">{% endif %}
 
@@ -13,8 +13,8 @@
 	<meta property="og:site_name" content="YomuNews">
 	<meta property="og:title" content="{% if page.title %}{{ page.title }} · YomuNews{% else %}{{ site.page_title }}{% endif %}">
 	<meta property="og:description" content="{{ site.app_description | escape }}">
-	<meta property="og:url" content="{{ site.site_url }}{{ page.url }}">
-	<meta property="og:image" content="{{ site.site_url }}/assets/landing/icon.png">
+	<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+	<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/landing/icon.png">
 	<meta name="twitter:card" content="summary">
 
 	<link rel="icon" type="image/png" href="{{ root }}assets/landing/icon.png">
