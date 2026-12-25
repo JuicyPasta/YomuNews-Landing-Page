@@ -28,7 +28,7 @@ The app uses Firebase Crashlytics and Google Analytics for Firebase. They send c
 
 ## What stays on your phone
 
-Reminders are scheduled on your phone; nothing about them is sent anywhere. Your reading level filter stays on the phone too.
+Reminders are scheduled on your phone; nothing about them is sent anywhere. Your reading level filter stays on the phone too. From version 2.1, the study plan (articles you finished, words you missed and your weekly numbers) is made and kept on your phone.
 
 ## What I don't do
 

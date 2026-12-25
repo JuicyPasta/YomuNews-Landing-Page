@@ -19,7 +19,7 @@ You must be at least 4 years old to use our services. By using YomuNews, you rep
 You can use YomuNews without an account. Signing in keeps your progress across devices; if you create an account, you agree to provide accurate, current, and complete information.
 
 ### Subscription Services
-YomuNews Premium is an optional subscription, monthly or yearly. Every article stays free; a subscription supports the daily article and shows a Premium badge on your profile. By subscribing, you agree to pay the subscription fees and any applicable taxes.
+YomuNews Premium is an optional subscription, monthly or yearly. Every article stays free; a subscription supports the daily article, shows a Premium badge on your profile and, from version 2.1, adds a study plan: review of words from quiz questions you miss, short lessons and a weekly report. By subscribing, you agree to pay the subscription fees and any applicable taxes.
 
 ## User Responsibilities
 
