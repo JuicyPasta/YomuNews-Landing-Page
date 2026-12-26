@@ -7,7 +7,7 @@ include_in_footer: true
 
 # Privacy Policy
 
-Last updated: December 13, 2026
+Last updated: December 25, 2026
 
 This is everything the YomuNews app sends off your phone, where it goes, and why.
 
