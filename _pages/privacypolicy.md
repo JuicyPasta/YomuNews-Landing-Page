@@ -7,7 +7,7 @@ include_in_footer: true
 
 # Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 30, 2026
 
 This is everything the YomuNews app sends off your phone, where it goes, and why.
 
@@ -17,7 +17,7 @@ The first time you open the app it makes an account for you, no sign-in needed. 
 
 - **Display name and animal picture.** You start with a made-up name like "Rosy Saru" and can change it. Your name, picture, points and country are shown on the leaderboards, which other readers can see.
 - **Country.** Taken from your phone's region setting unless you pick one. Used for the country leaderboards.
-- **Progress.** Points, levels, streaks, quests, medals, articles finished, quiz answers and grades, daily game results, your time zone (so your day starts at your midnight) and whether dark mode is on.
+- **Progress.** Points, levels, streaks, quests and chests opened, charms (called medals before version 2.2), articles finished, quiz answers and grades, daily game results, your time zone (so your day starts at your midnight) and whether dark mode is on.
 - **Saved words.**
 - **Whether you have Premium.** Apple handles the payment; I never see your card or Apple ID.
 - **Email address, only if you sign in** (Apple, Google or email). It's used to sign you in and keep your progress when you change phones. I don't send marketing email.
@@ -36,7 +36,7 @@ No ads, no selling or sharing your data, no tracking you across other apps or we
 
 ## Deleting your data
 
-Profile > Settings > Delete Account deletes your account, progress, medals, quiz answers and saved words right away. Your name leaves the leaderboards the next time they're rebuilt, within a day. You can also email me and I'll delete it for you.
+Profile > Settings > Delete Account deletes your account, progress, charms, quiz answers and saved words right away. Your name leaves the leaderboards the next time they're rebuilt, within a day. You can also email me and I'll delete it for you.
 
 ## Contact
 
